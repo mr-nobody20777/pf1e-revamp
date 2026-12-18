@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.25.0: summons, polymorph, metamagic and the other books' spells
 
 ### Changed
 - **Pathfinder 1e Content is now required.** The spell buffs the module applies (*Resistance*, *Virtue*, *Guidance* and many more) come from its buff compendium; without it those spells gave an empty buff.
